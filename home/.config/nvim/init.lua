@@ -104,16 +104,10 @@ vim.keymap.set(
 	{ noremap = true, silent = true }
 )
 
--- Toggling the central terminal
+-- Toggling the side terminal
 vim.keymap.set(
 	{ 'i', 'v', 'n', 't' }, '<C-`>',
-	'<cmd>1ToggleTerm direction=float<cr>',
-{ noremap = true, silent = true })
-
--- Toggling the horizontal terminal
-vim.keymap.set(
-	{ 'i', 'v', 'n', 't' }, '<C-1>',
-	'<cmd>2ToggleTerm direction=vertical size=80<cr>',
+	'<cmd>ToggleTerm direction=vertical size=80<cr>',
 { noremap = true, silent = true })
 
 -- Refactoring

@@ -9,7 +9,7 @@ function _G.venus_winbar()
   if vim.bo.modified then
     name = name .. ' ●'
   end
-  return '%=' .. name .. ' '
+  return '%#Normal#%=%* ' .. name .. ' '
 end
 
 vim.o.winbar = '%{%v:lua.venus_winbar()%}'
