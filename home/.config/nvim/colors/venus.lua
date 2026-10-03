@@ -35,6 +35,8 @@ local function build(c)
 		PmenuSel = { fg = c.ink, bg = c.seam },
 		StatusLine = { fg = c.ink, bg = c.plate },
 		StatusLineNC = { fg = c.faint, bg = c.mantle },
+		WinBar = { fg = c.ink, bold = true },
+		WinBarNC = { fg = c.faint },
 		TabLine = { fg = c.faint, bg = c.mantle },
 		TabLineSel = { fg = c.ink, bg = c.plate },
 		TabLineFill = { bg = c.bg },

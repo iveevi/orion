@@ -2,7 +2,7 @@ require('config.lazy')
 
 vim.cmd [[ colorscheme venus ]]
 
-vim.opt.laststatus = 3
+vim.opt.laststatus = 0
 vim.opt.showmode = false
 vim.opt.cmdheight = 0
 
