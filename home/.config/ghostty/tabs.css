@@ -94,25 +94,25 @@ tabbar tab > * {
 }
 
 tabbar tabbox > tabboxchild:nth-child(20n+1),
-tabbar tabbox > tabboxchild:nth-child(20n+2) { --tab-color: #8bc191; }
+tabbar tabbox > tabboxchild:nth-child(20n+2) { --tab-color: #a9beac; }
 tabbar tabbox > tabboxchild:nth-child(20n+3),
-tabbar tabbox > tabboxchild:nth-child(20n+4) { --tab-color: #72b490; }
+tabbar tabbox > tabboxchild:nth-child(20n+4) { --tab-color: #a0b9ab; }
 tabbar tabbox > tabboxchild:nth-child(20n+5),
-tabbar tabbox > tabboxchild:nth-child(20n+6) { --tab-color: #5ca890; }
+tabbar tabbox > tabboxchild:nth-child(20n+6) { --tab-color: #97b4aa; }
 tabbar tabbox > tabboxchild:nth-child(20n+7),
-tabbar tabbox > tabboxchild:nth-child(20n+8) { --tab-color: #4a9a8f; }
+tabbar tabbox > tabboxchild:nth-child(20n+8) { --tab-color: #90aea9; }
 tabbar tabbox > tabboxchild:nth-child(20n+9),
-tabbar tabbox > tabboxchild:nth-child(20n+10) { --tab-color: #3b8c8e; }
+tabbar tabbox > tabboxchild:nth-child(20n+10) { --tab-color: #89a8a8; }
 tabbar tabbox > tabboxchild:nth-child(20n+11),
-tabbar tabbox > tabboxchild:nth-child(20n+12) { --tab-color: #2c7e8c; }
+tabbar tabbox > tabboxchild:nth-child(20n+12) { --tab-color: #84a2a7; }
 tabbar tabbox > tabboxchild:nth-child(20n+13),
-tabbar tabbox > tabboxchild:nth-child(20n+14) { --tab-color: #20718b; }
+tabbar tabbox > tabboxchild:nth-child(20n+14) { --tab-color: #809ca5; }
 tabbar tabbox > tabboxchild:nth-child(20n+15),
-tabbar tabbox > tabboxchild:nth-child(20n+16) { --tab-color: #1d6188; }
+tabbar tabbox > tabboxchild:nth-child(20n+16) { --tab-color: #7d95a2; }
 tabbar tabbox > tabboxchild:nth-child(20n+17),
-tabbar tabbox > tabboxchild:nth-child(20n+18) { --tab-color: #225282; }
+tabbar tabbox > tabboxchild:nth-child(20n+18) { --tab-color: #7a8e9f; }
 tabbar tabbox > tabboxchild:nth-child(20n+19),
-tabbar tabbox > tabboxchild:nth-child(20n+20) { --tab-color: #29427a; }
+tabbar tabbox > tabboxchild:nth-child(20n+20) { --tab-color: #79889b; }
 
 tabbar tabbox > tabboxchild > tab {
   background-color: oklch(from var(--tab-color) calc(l * 0.55) calc(c * 0.7) h);
