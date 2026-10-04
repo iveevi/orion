@@ -2,9 +2,6 @@ require('config.lazy')
 
 vim.cmd [[ colorscheme venus ]]
 
-vim.opt.laststatus = 0
-vim.opt.statusline = '%='
-vim.opt.fillchars = { vert = '┃', stl = '━', stlnc = '━' }
 vim.opt.showmode = false
 vim.opt.cmdheight = 0
 
