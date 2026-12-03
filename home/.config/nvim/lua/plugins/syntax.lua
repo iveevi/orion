@@ -9,7 +9,7 @@ return {
 			vim.api.nvim_create_autocmd('FileType', {
         pattern = {
           'cpp', 'lua', 'vim', 'help', 'glsl', 'markdown', 'slang', 'python',
-          'wgsl', 'typst', 'shaderslang',
+          'wgsl', 'typst', 'shaderslang', 'cmake',
         },
 				callback = function()
 					pcall(vim.treesitter.start)

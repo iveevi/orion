@@ -32,7 +32,7 @@ end
 refresh()
 
 vim.api.nvim_create_autocmd({ 'WinNew', 'WinClosed', 'TabEnter', 'VimEnter' }, {
-  group = vim.api.nvim_create_augroup('VenusSeparators', { clear = true }),
+  group = vim.api.nvim_create_augroup('WindowSeparators', { clear = true }),
   callback = function()
     vim.schedule(refresh)
   end,

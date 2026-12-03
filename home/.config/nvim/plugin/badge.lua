@@ -58,7 +58,7 @@ local function render(win, current)
     vim.api.nvim_buf_set_lines(badge.buf, 0, -1, false, { text })
     badge.text = text
   end
-  local group = win == current and 'VenusBadge' or 'VenusBadgeNC'
+  local group = win == current and 'WindowBadge' or 'WindowBadgeNC'
   vim.wo[badge.win].winhighlight = 'Normal:' .. group
 end
 
@@ -89,7 +89,7 @@ vim.api.nvim_create_autocmd({
   'BufModifiedSet',
   'BufFilePost',
 }, {
-  group = vim.api.nvim_create_augroup('VenusBadge', { clear = true }),
+  group = vim.api.nvim_create_augroup('WindowBadge', { clear = true }),
   callback = function()
     vim.schedule(refresh)
   end,

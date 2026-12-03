@@ -1,6 +1,6 @@
 require('config.lazy')
 
-vim.cmd [[ colorscheme venus ]]
+vim.cmd [[ colorscheme europa ]]
 
 vim.opt.showmode = false
 vim.opt.cmdheight = 0
